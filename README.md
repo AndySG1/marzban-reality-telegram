@@ -36,7 +36,7 @@ Reality настраивается **без собственного домен�
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/<твой-аккаунт>/marzban-reality-telegram.git
+git clone https://github.com/AndySG1/marzban-reality-telegram.git
 cd marzban-reality-telegram
 chmod +x install.sh xray-user-stats.sh
 sudo bash install.sh
